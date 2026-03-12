@@ -1,0 +1,22 @@
+{
+    "name": "sarvika-portfolio",
+    "version": "1.0.0",
+    "description": "Interactive portfolio website for Sarvika G — MCA Student",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js",
+        "dev": "node server.js"
+    },
+    "keywords": [
+        "portfolio",
+        "mca",
+        "web"
+    ],
+    "author": "Sarvika G",
+    "license": "MIT",
+    "dependencies": {
+        "express": "^5.2.1"
+    },
+    "devDependencies": {},
+    "type": "commonjs"
+}

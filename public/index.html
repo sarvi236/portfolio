@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sarvika G — Portfolio</title>
+  <meta name="description"
+    content="Portfolio of Sarvika G, MCA student skilled in Python, Java, HTML/CSS, SQL, and AWS." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ─── NAV ─────────────────────────────────────────────── -->
+  <nav id="navbar">
+    <div class="nav-brand">SG</div>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#hero" class="nav-link" data-section="hero">Home</a></li>
+      <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+      <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+      <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+      <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+      <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+      <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ─── HERO ─────────────────────────────────────────────── -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <p class="hero-greeting">Hello, I'm</p>
+      <h1 class="hero-name">Sarvika G</h1>
+      <div class="hero-typewriter">
+        <span id="typewriter"></span><span class="cursor">|</span>
+      </div>
+      <p class="hero-tagline">Passionate about building smart, beautiful digital experiences.</p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span class="scroll-arrow"></span>
+    </div>
+  </section>
+
+  <!-- ─── ABOUT ─────────────────────────────────────────────── -->
+  <section id="about" class="section">
+    <h2 class="section-title reveal">About Me</h2>
+    <div class="about-grid reveal">
+      <div class="about-avatar">
+        <div class="avatar-ring"></div>
+        <div class="avatar-initials">SG</div>
+      </div>
+      <div class="about-text">
+        <p>I'm a Master of Computer Applications student at <strong>Kumaraguru College of Technology</strong>, driven by
+          a deep curiosity for technology and design. I love turning complex problems into clean, user-friendly
+          solutions.</p>
+        <p>With a solid foundation in programming languages, databases, and cloud services, I strive to learn
+          continuously and deliver impactful work wherever I go.</p>
+        <div class="about-badges">
+          <span class="badge">🎓 MCA Student</span>
+          <span class="badge">☁️ AWS Certified</span>
+          <span class="badge">🎨 UI Enthusiast</span>
+          <span class="badge">📚 Lifelong Learner</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── EDUCATION ─────────────────────────────────────────── -->
+  <section id="education" class="section section-alt">
+    <h2 class="section-title reveal">Education</h2>
+    <div class="timeline reveal">
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <span class="timeline-year">2025 – 2027</span>
+          <h3>Master of Computer Applications</h3>
+          <p>Kumaraguru College of Technology</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <span class="timeline-year">2021 – 2024</span>
+          <h3>Bachelor of Computer Application</h3>
+          <p>Sri Krishna Arts and Science College, Coimbatore — <strong>82%</strong></p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <span class="timeline-year">2021 (HSC)</span>
+          <h3>Higher Secondary Certificate</h3>
+          <p>Veveaham Matric Hr. Sec. School, Dharapuram — <strong>82.8%</strong></p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <span class="timeline-year">2019 (SSLC)</span>
+          <h3>Secondary School Leaving Certificate</h3>
+          <p>Veveaham Matric Hr. Sec. School, Dharapuram — <strong>86.5%</strong></p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ─── SKILLS ─────────────────────────────────────────────── -->
+  <section id="skills" class="section">
+    <h2 class="section-title reveal">Skills</h2>
+
+    <div class="skills-container">
+      <div class="skills-col reveal">
+        <h3 class="skills-sub">Technical Skills</h3>
+        <div class="skill-bars">
+          <div class="skill-item">
+            <div class="skill-label"><span>Python</span><span class="skill-pct">80%</span></div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="80"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span>Java</span><span class="skill-pct">70%</span></div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="70"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span>C</span><span class="skill-pct">75%</span></div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="75"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span>HTML &amp; CSS</span><span class="skill-pct">90%</span></div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="90"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span>SQL / MySQL</span><span class="skill-pct">78%</span></div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="78"></div>
+            </div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span>AWS Services</span><span class="skill-pct">65%</span></div>
+            <div class="skill-bar">
+              <div class="skill-fill" data-width="65"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="skills-col reveal">
+        <h3 class="skills-sub">Soft Skills</h3>
+        <div class="soft-skills-grid">
+          <div class="soft-card">💬 Effective Communication</div>
+          <div class="soft-card">👂 Active Listening</div>
+          <div class="soft-card">✍️ Precise Writing</div>
+          <div class="soft-card">🤝 Leadership</div>
+          <div class="soft-card">🔍 Attention to Detail</div>
+          <div class="soft-card">🧠 Problem Solving</div>
+        </div>
+
+        <h3 class="skills-sub" style="margin-top:30px;">Languages</h3>
+        <div class="lang-pills">
+          <span class="lang-pill">🇬🇧 English</span>
+          <span class="lang-pill">🇮🇳 Tamil</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── PROJECTS ──────────────────────────────────────────── -->
+  <section id="projects" class="section section-alt">
+    <h2 class="section-title reveal">Projects</h2>
+    <div class="projects-grid">
+
+      <div class="project-card reveal">
+        <div class="project-icon">🎓</div>
+        <h3>Student Result Management System</h3>
+        <p>A full-stack system to manage and display student academic records for students, teachers, and administrators
+          with secure databases and a user-friendly interface.</p>
+        <div class="tech-tags">
+          <span class="tech-tag">HTML</span>
+          <span class="tech-tag">CSS</span>
+          <span class="tech-tag">Python</span>
+          <span class="tech-tag">MySQL</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ─── EXPERIENCE ─────────────────────────────────────────── -->
+  <section id="experience" class="section">
+    <h2 class="section-title reveal">Experience &amp; Certifications</h2>
+
+    <div class="exp-grid">
+      <div class="exp-card reveal">
+        <div class="exp-icon">☁️</div>
+        <h3>AWS Internship</h3>
+        <ul>
+          <li>Gained hands-on knowledge of Amazon Connect as a cloud contact center solution.</li>
+          <li>Created AWS accounts and configured instances in the Singapore region.</li>
+          <li>Built AI conversational flows using Amazon Lex.</li>
+          <li>Worked with AWS Lambda and DynamoDB for serverless backend logic.</li>
+        </ul>
+      </div>
+
+      <div class="exp-card reveal">
+        <div class="exp-icon">📜</div>
+        <h3>Professional Skills Program</h3>
+        <p>Completed a 20-day professional skill development program conducted by <strong>Core Training
+            Institution</strong>, covering industry-relevant technical and soft skills.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── INTERESTS ─────────────────────────────────────────── -->
+  <section id="interests" class="section section-alt">
+    <h2 class="section-title reveal">Personal Interests</h2>
+    <div class="interests-grid reveal">
+      <div class="interest-item">🎬<span>Movies</span></div>
+      <div class="interest-item">📖<span>Reading</span></div>
+      <div class="interest-item">🎵<span>Music</span></div>
+      <div class="interest-item">🖼️<span>Photo Editing</span></div>
+      <div class="interest-item">🎨<span>Drawing</span></div>
+      <div class="interest-item">💻<span>Front-End Dev</span></div>
+    </div>
+  </section>
+
+  <!-- ─── CONTACT ──────────────────────────────────────────── -->
+  <section id="contact" class="section">
+    <h2 class="section-title reveal">Get In Touch</h2>
+    <div class="contact-grid reveal">
+
+      <div class="contact-info">
+        <div class="contact-item">
+          <span class="contact-icon">📞</span>
+          <a href="tel:8825671112">8825671112</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon">✉️</span>
+          <a href="mailto:gmbharani24032004@gmail.com">gmbharani24032004@gmail.com</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon">🔗</span>
+          <a href="https://www.linkedin.com/in/sarvika-g-224872283" target="_blank" rel="noopener">LinkedIn Profile</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon">📍</span>
+          <span>225/2, Sambath Nagar, Dharapuram – 638656</span>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm" onsubmit="handleFormSubmit(event)">
+        <div class="form-group">
+          <input type="text" id="fname" name="name" placeholder="Your Name" required />
+          <label for="fname">Your Name</label>
+        </div>
+        <div class="form-group">
+          <input type="email" id="femail" name="email" placeholder="Your Email" required />
+          <label for="femail">Your Email</label>
+        </div>
+        <div class="form-group">
+          <textarea id="fmsg" name="message" rows="4" placeholder="Your Message" required></textarea>
+          <label for="fmsg">Your Message</label>
+        </div>
+        <button type="submit" class="btn btn-primary" id="submitBtn">Send Message ✉️</button>
+        <p id="formFeedback" class="form-feedback"></p>
+      </form>
+
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ────────────────────────────────────────────── -->
+  <footer id="footer">
+    <p>Designed &amp; built with ❤️ by <strong>Sarvika G</strong> · DOB: 24.03.2004</p>
+    <p class="footer-copy">© 2026 All rights reserved.</p>
+  </footer>
+
+  <!-- Back to top -->
+  <button id="backToTop" title="Back to top" aria-label="Back to top">↑</button>
+
+  <script>
+    /* ── Typewriter ── */
+    const roles = [
+      'MCA Student 🎓',
+      'Python Developer 🐍',
+      'Front-End Enthusiast 🎨',
+      'AWS Explorer ☁️',
+    ];
+    let ri = 0, ci = 0, deleting = false;
+    const tw = document.getElementById('typewriter');
+    function typeLoop() {
+      const word = roles[ri];
+      tw.textContent = deleting ? word.slice(0, ci--) : word.slice(0, ci++);
+      if (!deleting && ci > word.length) { deleting = true; setTimeout(typeLoop, 1200); return; }
+      if (deleting && ci < 0) { deleting = false; ri = (ri + 1) % roles.length; }
+      setTimeout(typeLoop, deleting ? 55 : 90);
+    }
+    typeLoop();
+
+    /* ── Sticky nav + active section highlight ── */
+    const navbar = document.getElementById('navbar');
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 40);
+      document.getElementById('backToTop').classList.toggle('visible', window.scrollY > 400);
+
+      let current = '';
+      sections.forEach(s => {
+        if (window.scrollY >= s.offsetTop - 100) current = s.id;
+      });
+      navLinks.forEach(l => l.classList.toggle('active', l.dataset.section === current));
+    }, { passive: true });
+
+    /* ── Mobile nav toggle ── */
+    document.getElementById('navToggle').addEventListener('click', () => {
+      document.getElementById('navLinks').classList.toggle('open');
+      document.getElementById('navToggle').classList.toggle('open');
+    });
+    document.querySelectorAll('.nav-link').forEach(l =>
+      l.addEventListener('click', () => {
+        document.getElementById('navLinks').classList.remove('open');
+        document.getElementById('navToggle').classList.remove('open');
+      })
+    );
+
+    /* ── Smooth scroll ── */
+    document.querySelectorAll('a[href^="#"]').forEach(a =>
+      a.addEventListener('click', e => {
+        e.preventDefault();
+        const target = document.querySelector(a.getAttribute('href'));
+        if (target) target.scrollIntoView({ behavior: 'smooth' });
+      })
+    );
+
+    /* ── Scroll reveal ── */
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('revealed');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    /* ── Skill bars ── */
+    const barObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.querySelectorAll('.skill-fill').forEach(fill => {
+            fill.style.width = fill.dataset.width + '%';
+          });
+          barObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.3 });
+    document.querySelectorAll('.skill-bars').forEach(el => barObserver.observe(el));
+
+    /* ── Back to top ── */
+    document.getElementById('backToTop').addEventListener('click', () =>
+      window.scrollTo({ top: 0, behavior: 'smooth' })
+    );
+
+    /* ── Contact form ── */
+    function handleFormSubmit(e) {
+      e.preventDefault();
+      const btn = document.getElementById('submitBtn');
+      const fb = document.getElementById('formFeedback');
+      btn.disabled = true;
+      btn.textContent = 'Sending…';
+      setTimeout(() => {
+        btn.textContent = '✅ Sent!';
+        fb.textContent = 'Thanks for reaching out! I\'ll get back to you soon.';
+        fb.classList.add('success');
+        document.getElementById('contactForm').reset();
+        setTimeout(() => { btn.disabled = false; btn.textContent = 'Send Message ✉️'; fb.textContent = ''; fb.classList.remove('success'); }, 4000);
+      }, 1500);
+    }
+  </script>
+</body>
+
+</html>
